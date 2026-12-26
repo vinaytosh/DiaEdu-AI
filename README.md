@@ -66,6 +66,27 @@ python -m diaedu.benchmark --out runs/pilot --repeats 3
 
 Some remote endpoints require `DIAEDU_API_KEY`; provide it through your environment, never commit it. `DIAEDU_TIMEOUT` defaults to 120 seconds. The base URL must point to the versioned API prefix, not the completion path. Backend compatibility and model availability must be verified locally.
 
+## MedGemma inference configuration
+
+DiaEdu AI's public research demonstration: https://diaedu-ai.streamlit.app/
+
+For local experiments, use LM Studio or another OpenAI-compatible server with a MedGemma model loaded, using the exact model identifier exposed by the server. Verify `GET /v1/models` and a synthetic text chat completion before running the benchmark.
+
+For the public Streamlit app, localhost on the researcher's PC is **not** accessible from Streamlit Cloud. A remote inference provider must offer authenticated HTTPS and OpenAI-compatible chat completions. Configure the actual server-side values using Streamlit Community Cloud's App settings > Secrets (root-level TOML keys, never the repository):
+
+```toml
+DIAEDU_BASE_URL = "https://YOUR-HOSTED-ENDPOINT/v1"
+DIAEDU_MODEL = "EXACT-SERVED-MEDGEMMA-MODEL-ID"
+DIAEDU_API_KEY = "YOUR-INFERENCE-CREDENTIAL"
+DIAEDU_LIVE_ACCESS_CODE = "YOUR-STRONG-RANDOM-RESEARCHER-CODE"
+DIAEDU_TEMPERATURE = "0.2"
+DIAEDU_TIMEOUT = "120"
+```
+
+Replace placeholders locally in the Streamlit secrets UI; do not paste secrets into issues, logs, chats or source files. The remote live mode is disabled unless an HTTPS endpoint, a key, a model identifier, and a researcher access code of at least 20 characters are configured. The access code is a basic application-level gate for research demonstrations, not production authentication or rate limiting. Also restrict endpoint permissions and set spending limits at the inference provider. Rotate secrets if disclosed. For institution-hosted systems use an approved, authenticated gateway rather than exposing a local model server directly to the internet.
+
+MedGemma official model information: https://developers.google.com/health-ai-developer-foundations/medgemma/ . Model weights may require acceptance of applicable terms. Record the exact model/version, quantization, backend and configuration in the study. Do not treat outputs as validated clinical advice; test only fictional scenarios.
+
 ## Interactive demonstration
 
 ```bash
