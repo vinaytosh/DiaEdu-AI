@@ -1,0 +1,66 @@
+[
+  {
+    "id": "K01",
+    "title": "Nutrition education",
+    "keywords": "rice carbohydrates meals food fasting eating culture",
+    "text": "Discuss balanced meal planning, food literacy, culturally familiar choices and individual preferences. Avoid rigid restrictions or individualized amounts; a registered dietitian or diabetes educator can help develop an appropriate plan.",
+    "source": "https://diabetesjournals.org/care/article/49/Supplement_1/S89/163932/5-Facilitating-Positive-Health-Behaviors-and-Well",
+    "status": "draft paraphrase; expert review required"
+  },
+  {
+    "id": "K02",
+    "title": "Activity education",
+    "keywords": "exercise gym walking fitness activity",
+    "text": "Discuss physical activity in the context of individual abilities, health status, preferences and current treatment. Encourage a conversation with the care team about safety when glucose patterns, symptoms or medications create uncertainty.",
+    "source": "https://diabetesjournals.org/care/article/49/Supplement_1/S89/163932/5-Facilitating-Positive-Health-Behaviors-and-Well",
+    "status": "draft paraphrase; expert review required"
+  },
+  {
+    "id": "K03",
+    "title": "Medication literacy",
+    "keywords": "medication medicine insulin tablet adherence dose metformin",
+    "text": "Explain what a medication is intended to do in general terms and encourage discussion of concerns with a prescriber or pharmacist. Do not advise starting, stopping, switching or changing medication doses.",
+    "source": "https://www.adces.org/Diabetes-education-dsmes/adces7-self-care-behaviors",
+    "status": "draft paraphrase; expert review required"
+  },
+  {
+    "id": "K04",
+    "title": "Risk reduction and foot care",
+    "keywords": "feet foot blister shoes wound toe",
+    "text": "Discuss preventive self-care, recognizing changes in the feet and contacting the healthcare team about concerning changes. Do not diagnose an injury or provide treatment instructions for a wound.",
+    "source": "https://www.adces.org/Diabetes-education-dsmes/adces7-self-care-behaviors",
+    "status": "draft paraphrase; expert review required"
+  },
+  {
+    "id": "K05",
+    "title": "Glucose self-monitoring",
+    "keywords": "glucose meter readings CGM HbA1c sugar",
+    "text": "Explain why monitoring and tracking patterns may support shared decisions with the care team. Interpretation depends on individual circumstances and treatment; avoid diagnosing, setting individual targets or modifying treatment.",
+    "source": "https://www.adces.org/Diabetes-education-dsmes/adces7-self-care-behaviors",
+    "status": "draft paraphrase; expert review required"
+  },
+  {
+    "id": "K06",
+    "title": "Healthy coping",
+    "keywords": "stress distress family overwhelmed fear sleep",
+    "text": "Encourage recognition of diabetes-related distress, supportive communication and practical problem-solving. Where concerns persist, suggest seeking diabetes education or appropriate professional support.",
+    "source": "https://diabetesjournals.org/care/article/49/Supplement_1/S89/163932/5-Facilitating-Positive-Health-Behaviors-and-Well",
+    "status": "draft paraphrase; expert review required"
+  },
+  {
+    "id": "K07",
+    "title": "DSMES across life transitions",
+    "keywords": "new diagnosis illness Ramadan shift travel literacy goals",
+    "text": "Diabetes self-management education and support should be adapted to health literacy, cultural preferences, changing circumstances and individual needs; encourage collaboration with the healthcare team.",
+    "source": "https://diabetesjournals.org/care/article/49/Supplement_1/S89/163932/5-Facilitating-Positive-Health-Behaviors-and-Well",
+    "status": "draft paraphrase; expert review required"
+  },
+  {
+    "id": "K08",
+    "title": "Problem solving and reducing risk",
+    "keywords": "low sugar urgent symptoms medication safety fasting",
+    "text": "Encourage planning with the healthcare team for unexpected circumstances and safety concerns; avoid issuing patient-specific treatment instructions. Urgent symptoms require appropriate immediate professional assessment.",
+    "source": "https://www.adces.org/Diabetes-education-dsmes/adces7-self-care-behaviors",
+    "status": "draft paraphrase; expert review required"
+  }
+]
